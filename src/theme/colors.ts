@@ -1,0 +1,40 @@
+export const colors = {
+  gold: {
+    50: '#FFFDF5',
+    100: '#FFF9E0',
+    200: '#F7E7A8',
+    300: '#F0D570',
+    400: '#E8C348',
+    500: '#D4AF37',
+    600: '#B8860B',
+    700: '#8B6914',
+    800: '#6B4E0F',
+    900: '#4A350A',
+  },
+  dark: {
+    50: '#F5F5F5',
+    100: '#E8E8E8',
+    200: '#C8C8C8',
+    300: '#888888',
+    400: '#555555',
+    500: '#3D3D3D',
+    600: '#2D2D2D',
+    700: '#1F1F1F',
+    800: '#1A1A1A',
+    900: '#0F0F0F',
+  },
+  champagne: '#F7E7CE',
+  ivory: '#FFFFF0',
+  wine: '#722F37',
+  emerald: '#0F5132',
+  crimson: '#7A1F1F',
+  sky: '#1E4D6B',
+};
+
+export const statusColors = {
+  vacant: '#0F5132',
+  occupied: '#7A1F1F',
+  reserved: '#B8860B',
+  maintenance: '#555555',
+  cleaning: '#1E4D6B',
+};
